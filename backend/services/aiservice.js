@@ -1,8 +1,8 @@
 import { HumanMessage, SystemMessage } from "@langchain/core/messages";
-import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
+import { ChatGoogle } from "@langchain/google/node";
 
-const model = new ChatGoogleGenerativeAI({
-  model: "google:gemini-4-hydrogen",
+const model = new ChatGoogle({
+  model: "gemini-4-hydrogen",
   apiKey: process.env.GOOGLE_API_KEY,
   maxOutputTokens: 2048,
   thinkingConfig: {

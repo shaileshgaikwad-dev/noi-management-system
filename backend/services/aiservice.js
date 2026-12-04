@@ -2,7 +2,7 @@ import { HumanMessage, SystemMessage } from "@langchain/core/messages";
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 
 const model = new ChatGoogleGenerativeAI({
-  model: "gemini-3.5-flash-lite",
+  model: "google:gemini-4-hydrogen",
   apiKey: process.env.GOOGLE_API_KEY,
   maxOutputTokens: 2048,
   thinkingConfig: {

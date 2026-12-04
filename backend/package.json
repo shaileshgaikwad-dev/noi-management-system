@@ -12,6 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "@langchain/core": "^1.2.11",
+    "@langchain/google": "^0.2.18",
     "@langchain/google-genai": "^2.3.2",
     "@langchain/openai": "^1.5.13",
     "bcryptjs": "^3.0.3",

@@ -25,7 +25,7 @@ export async function askAiController(req, res) {
       .status(200)
       .json({
         success: true,
-        message: "Google Gemini 3.6 flash Ai is working",
+        message: "Google Gemini Ai is working",
         answer,
       });
   } catch (error) {

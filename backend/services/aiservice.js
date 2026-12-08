@@ -4,10 +4,6 @@ import { ChatGoogle } from "@langchain/google/node";
 const model = new ChatGoogle({
   model: "gemini-4-hydrogen",
   apiKey: process.env.GOOGLE_API_KEY,
-  maxOutputTokens: 2048,
-  thinkingConfig: {
-    thinkingLevel: "MEDIUM",
-  },
 });
 
 const System_prompt = `You are the official AI assistant for NOI Management, a business that helps customers with Notice of Intimation (NOI) services in Maharashtra, India.

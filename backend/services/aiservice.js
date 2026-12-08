@@ -1,9 +1,9 @@
 import { HumanMessage, SystemMessage } from "@langchain/core/messages";
 import { initChatModel } from "langchain";
 
-const model = await initChatModel("google:gemini-4-hydrogen", {
-  maxRetries: 10, // Increase for unreliable networks (default: 6)
-  timeout: 120_000, // Milliseconds; increase for slow connections
+const model = await initChatModel("gemini-3.5-flash-lite", {
+  modelProvider: "google-genai",
+  apiKey: process.env.GOOGLE_API_KEY,
 });
 
 const System_prompt = `You are the official AI assistant for NOI Management, a business that helps customers with Notice of Intimation (NOI) services in Maharashtra, India.
